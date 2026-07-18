@@ -1,0 +1,601 @@
+review_text,sentiment
+"giao hàng chậm trễ, shipper thái độ lồi lõm khó chịu vô cùng qa",0
+"burger bò bị khô cứng, khoai tây chiên thì bị ỉu xìu ko còn giòn nữa ghê",0
+"giao hàng nhanh lắm, đồ ăn đóng gói cẩn thận, gà vẫn còn nóng hổi luôn á ko biết nữa",1
+"khoai tây chiên giòn rụm, ship nhanh cực kì, sẽ ủng hộ dài dài",1
+"Gà rán giòn ngon, phục vụ nhanh, xuất sắc luôn nha kfc!!",1
+"đồ ăn ngon lắm nha, sạch sẽ vệ sinh, khuyên mn nên mua ăn thử á",1
+"gà giòn cay kfc ngon nhất hệ mặt trời, tuần nào cũng phải đặt ăn mới chịu đc :D",1
+"thái độ nv phục vụ tệ quá, càu nhàu và gắt gỏng với khách hàng",0
+"đắt quá đi mất thôi, phần cơm gà ít xỉu ăn ko bõ dính răng nữa qa",0
+"phô mai viên ngon xuất sắc, béo ngậy kéo sợi dài thích cực qa",1
+"giao hàng nhanh lắm, đồ ăn đóng gói cẩn thận, gà vẫn còn nóng hổi luôn á s2",1
+"mì ý ngon chuẩn vị, sốt siêu nhiều, 7up lạnh đã khát, tuyệt vời quá shop thui",1
+"Gà rán giòn ngon, phục vụ nhanh, xuất sắc luôn nha kfc! ko biết nữa",1
+"kfc thì lúc nào cũng ngon r, trà chanh mát lạnh sảng khoái cực kì!",1
+"gà chiên bị khét đen thùi lùi đắng nghét, ko dám cho con ăn luôn qa",0
+"gà nguội ngắt ăn chán quá đi, giao hàng lâu ơi là lâu bực mình ghê qa",0
+"burger bò bị khô cứng, khoai tây chiên thì bị ỉu xìu ko còn giòn nữa qa",0
+"không gian quán quá ồn ào và mất vệ sinh, sàn nhà đầy giấy ăn rác rưởi :(",0
+"gà chiên ráo dầu, ăn ko bị ngấy chút nào, nhân viên thân thiện dã man nha",1
+"combo gà giá hợp lý, ăn no nê luôn á, nói chung rất hài lòng",1
+"phô mai viên ngon xuất sắc, béo ngậy kéo sợi dài thích cực thui",1
+"burger bò bị khô cứng, khoai tây chiên thì bị ỉu xìu ko còn giòn nữa nha",0
+"chờ hơn 1 tiếng mới giao tới nơi, đồ ăn nguội tanh nguội ngắt hết ngon rồi :(",0
+"mì ý ngon chuẩn vị, sốt siêu nhiều, 7up lạnh đã khát, tuyệt vời quá shop á",1
+"quán phục vụ chậm quá trời, xếp hàng chờ mòn mỏi cả buổi tối ghê",0
+"chờ hơn 1 tiếng mới giao tới nơi, đồ ăn nguội tanh nguội ngắt hết ngon rồi á",0
+"đồ ăn ngon, nóng hổi, giao hàng nhanh chóng, shipper lịch sự nữa chớ!",1
+"giao hàng nhanh lắm, đồ ăn đóng gói cẩn thận, gà vẫn còn nóng hổi luôn á nha",1
+"khoai tây chiên giòn rụm, ship nhanh cực kì, sẽ ủng hộ dài dài thui",1
+"thích nhất salad kfc tươi ngon sốt béo, gà giòn cay đỉnh chóp luôn qa",1
+"burger ăn vừa miệng, nước ngọt lạnh buốt đã khát ghê!",1
+"giao sai món rồi shop ơi, đặt salad gà mà giao thành khoai tây chiên là sao qa",0
+"gà nguội ngắt ăn chán quá đi, giao hàng lâu ơi là lâu bực mình ghê :(",0
+"burger ăn vừa miệng, nước ngọt lạnh buốt đã khát ghê :D",1
+"thái độ nv phục vụ tệ quá, càu nhàu và gắt gỏng với khách hàng ghê",0
+"Gà rán giòn ngon, phục vụ nhanh, xuất sắc luôn nha kfc! qa",1
+"gà nguội ngắt ăn chán quá đi, giao hàng lâu ơi là lâu bực mình ghê :(",0
+"thái độ nv phục vụ tệ quá, càu nhàu và gắt gỏng với khách hàng ko biết nữa",0
+"không gian quán quá ồn ào và mất vệ sinh, sàn nhà đầy giấy ăn rác rưởi qa",0
+"đồ ăn ngon, nóng hổi, giao hàng nhanh chóng, shipper lịch sự nữa chớ nha",1
+"không gian quán quá ồn ào và mất vệ sinh, sàn nhà đầy giấy ăn rác rưởi :(",0
+"quán phục vụ chậm quá trời, xếp hàng chờ mòn mỏi cả buổi tối ko biết nữa",0
+"thái độ nv phục vụ tệ quá, càu nhàu và gắt gỏng với khách hàng ko biết nữa",0
+"quán phục vụ chậm quá trời, xếp hàng chờ mòn mỏi cả buổi tối á",0
+"burger ăn vừa miệng, nước ngọt lạnh buốt đã khát ghê :D",1
+gà rán bị ngấm dầu nhiều quá ăn ngấy vđ ko chịu nổi :(,0
+"gà giòn cay kfc ngon nhất hệ mặt trời, tuần nào cũng phải đặt ăn mới chịu đc :D",1
+"không gian quán quá ồn ào và mất vệ sinh, sàn nhà đầy giấy ăn rác rưởi ko biết nữa",0
+"thiếu đồ của khách nha shop, đặt combo có nước ngọt mà ko giao pepsi kèm theo ko biết nữa",0
+"gà giòn cay kfc ngon nhất hệ mặt trời, tuần nào cũng phải đặt ăn mới chịu đc thui",1
+"quán sạch sẽ, không gian thoáng đãng, phục vụ chu đáo tận tình 5 sao qa",1
+"mì ý ngon chuẩn vị, sốt siêu nhiều, 7up lạnh đã khát, tuyệt vời quá shop qa",1
+"gà giòn cay kfc ngon nhất hệ mặt trời, tuần nào cũng phải đặt ăn mới chịu đc thui",1
+"thiếu đồ của khách nha shop, đặt combo có nước ngọt mà ko giao pepsi kèm theo :(",0
+"quán phục vụ chậm quá trời, xếp hàng chờ mòn mỏi cả buổi tối :(",0
+"giao hàng nhanh lắm, đồ ăn đóng gói cẩn thận, gà vẫn còn nóng hổi luôn á nha",1
+"phô mai viên ngon xuất sắc, béo ngậy kéo sợi dài thích cực s2",1
+"sốt mì ý bị chua quá khó ăn, phô mai viên nguội lạnh mất hết độ béo ngậy qa",0
+"thiếu đồ của khách nha shop, đặt combo có nước ngọt mà ko giao pepsi kèm theo qa",0
+"thái độ nv phục vụ tệ quá, càu nhàu và gắt gỏng với khách hàng qa",0
+"không gian quán quá ồn ào và mất vệ sinh, sàn nhà đầy giấy ăn rác rưởi :(",0
+"giao hàng nhanh lắm, đồ ăn đóng gói cẩn thận, gà vẫn còn nóng hổi luôn á ko biết nữa",1
+"đắt quá đi mất thôi, phần cơm gà ít xỉu ăn ko bõ dính răng nữa ghê",0
+"phô mai viên ngon xuất sắc, béo ngậy kéo sợi dài thích cực qa",1
+"gà rán bên trong còn đỏ đỏ chưa chín kĩ, sợ bị ngộ động ghê, làm ăn cẩu thả ko biết nữa",0
+"phô mai viên ngon xuất sắc, béo ngậy kéo sợi dài thích cực!",1
+"giao sai món rồi shop ơi, đặt salad gà mà giao thành khoai tây chiên là sao!",0
+"giao hàng chậm trễ, shipper thái độ lồi lõm khó chịu vô cùng nha",0
+"giao hàng nhanh lắm, đồ ăn đóng gói cẩn thận, gà vẫn còn nóng hổi luôn á :D",1
+"mì ý ngon chuẩn vị, sốt siêu nhiều, 7up lạnh đã khát, tuyệt vời quá shop qa",1
+"mì ý ngon chuẩn vị, sốt siêu nhiều, 7up lạnh đã khát, tuyệt vời quá shop nha",1
+"gà rán bên trong còn đỏ đỏ chưa chín kĩ, sợ bị ngộ động ghê, làm ăn cẩu thả :(",0
+"mì ý ngon chuẩn vị, sốt siêu nhiều, 7up lạnh đã khát, tuyệt vời quá shop :D",1
+"phô mai viên ngon xuất sắc, béo ngậy kéo sợi dài thích cực s2",1
+"combo gà giá hợp lý, ăn no nê luôn á, nói chung rất hài lòng s2",1
+"thích nhất salad kfc tươi ngon sốt béo, gà giòn cay đỉnh chóp luôn á",1
+"gà chiên ráo dầu, ăn ko bị ngấy chút nào, nhân viên thân thiện dã man ko biết nữa",1
+"quán phục vụ chậm quá trời, xếp hàng chờ mòn mỏi cả buổi tối nha",0
+"Gà rán giòn ngon, phục vụ nhanh, xuất sắc luôn nha kfc!!",1
+"thiếu đồ của khách nha shop, đặt combo có nước ngọt mà ko giao pepsi kèm theo :(",0
+"phô mai viên ngon xuất sắc, béo ngậy kéo sợi dài thích cực s2",1
+"sốt mì ý bị chua quá khó ăn, phô mai viên nguội lạnh mất hết độ béo ngậy!",0
+"đắt quá đi mất thôi, phần cơm gà ít xỉu ăn ko bõ dính răng nữa thui",0
+"burger ăn vừa miệng, nước ngọt lạnh buốt đã khát ghê!",1
+"combo gà giá hợp lý, ăn no nê luôn á, nói chung rất hài lòng!",1
+"chờ hơn 1 tiếng mới giao tới nơi, đồ ăn nguội tanh nguội ngắt hết ngon rồi!",0
+"gà chiên ráo dầu, ăn ko bị ngấy chút nào, nhân viên thân thiện dã man ko biết nữa",1
+"gà chiên ráo dầu, ăn ko bị ngấy chút nào, nhân viên thân thiện dã man qa",1
+"burger bò bị khô cứng, khoai tây chiên thì bị ỉu xìu ko còn giòn nữa qa",0
+"thiếu đồ của khách nha shop, đặt combo có nước ngọt mà ko giao pepsi kèm theo thui",0
+"thiếu đồ của khách nha shop, đặt combo có nước ngọt mà ko giao pepsi kèm theo :(",0
+gà rán bị ngấm dầu nhiều quá ăn ngấy vđ ko chịu nổi á,0
+"thiếu đồ của khách nha shop, đặt combo có nước ngọt mà ko giao pepsi kèm theo",0
+"kfc thì lúc nào cũng ngon r, trà chanh mát lạnh sảng khoái cực kì :D",1
+"gà chiên bị khét đen thùi lùi đắng nghét, ko dám cho con ăn luôn :(",0
+"không gian quán quá ồn ào và mất vệ sinh, sàn nhà đầy giấy ăn rác rưởi qa",0
+"burger bò bị khô cứng, khoai tây chiên thì bị ỉu xìu ko còn giòn nữa",0
+"gà ăn nhạt nhẽo quá, tương ớt tương cà cho kèm thì quá ít thui",0
+"gà nguội ngắt ăn chán quá đi, giao hàng lâu ơi là lâu bực mình ghê :(",0
+"giao hàng chậm trễ, shipper thái độ lồi lõm khó chịu vô cùng :(",0
+"burger bò bị khô cứng, khoai tây chiên thì bị ỉu xìu ko còn giòn nữa thui",0
+"đồ ăn ngon, nóng hổi, giao hàng nhanh chóng, shipper lịch sự nữa chớ thui",1
+"quán sạch sẽ, không gian thoáng đãng, phục vụ chu đáo tận tình 5 sao ko biết nữa",1
+"giao sai món rồi shop ơi, đặt salad gà mà giao thành khoai tây chiên là sao ko biết nữa",0
+"burger bò ngon xỉu, phô mai viên béo ngậy, cho 10 điểm chất lượng nha",1
+"đắt quá đi mất thôi, phần cơm gà ít xỉu ăn ko bõ dính răng nữa ghê",0
+"gà ăn nhạt nhẽo quá, tương ớt tương cà cho kèm thì quá ít :(",0
+"đồ ăn ngon lắm nha, sạch sẽ vệ sinh, khuyên mn nên mua ăn thử :D",1
+"đồ ăn ngon, nóng hổi, giao hàng nhanh chóng, shipper lịch sự nữa chớ á",1
+"đồ ăn ngon lắm nha, sạch sẽ vệ sinh, khuyên mn nên mua ăn thử nha",1
+"gà chiên ráo dầu, ăn ko bị ngấy chút nào, nhân viên thân thiện dã man!",1
+"thái độ nv phục vụ tệ quá, càu nhàu và gắt gỏng với khách hàng :(",0
+"không gian quán quá ồn ào và mất vệ sinh, sàn nhà đầy giấy ăn rác rưởi qa",0
+"thái độ nv phục vụ tệ quá, càu nhàu và gắt gỏng với khách hàng á",0
+"burger ăn vừa miệng, nước ngọt lạnh buốt đã khát ghê nha",1
+"burger bò ngon xỉu, phô mai viên béo ngậy, cho 10 điểm chất lượng qa",1
+"gà giòn cay kfc ngon nhất hệ mặt trời, tuần nào cũng phải đặt ăn mới chịu đc s2",1
+"quán sạch sẽ, không gian thoáng đãng, phục vụ chu đáo tận tình 5 sao nha",1
+"burger ăn vừa miệng, nước ngọt lạnh buốt đã khát ghê á",1
+"thích nhất salad kfc tươi ngon sốt béo, gà giòn cay đỉnh chóp luôn nha",1
+"giao hàng chậm trễ, shipper thái độ lồi lõm khó chịu vô cùng ko biết nữa",0
+"gà giòn cay kfc ngon nhất hệ mặt trời, tuần nào cũng phải đặt ăn mới chịu đc ko biết nữa",1
+"Gà rán giòn ngon, phục vụ nhanh, xuất sắc luôn nha kfc! nha",1
+"quán phục vụ chậm quá trời, xếp hàng chờ mòn mỏi cả buổi tối :(",0
+"sốt mì ý bị chua quá khó ăn, phô mai viên nguội lạnh mất hết độ béo ngậy :(",0
+"mì ý ngon chuẩn vị, sốt siêu nhiều, 7up lạnh đã khát, tuyệt vời quá shop",1
+"gà ăn nhạt nhẽo quá, tương ớt tương cà cho kèm thì quá ít!",0
+"burger bò bị khô cứng, khoai tây chiên thì bị ỉu xìu ko còn giòn nữa",0
+"burger ăn vừa miệng, nước ngọt lạnh buốt đã khát ghê s2",1
+"combo gà giá hợp lý, ăn no nê luôn á, nói chung rất hài lòng nha",1
+"đồ ăn ngon lắm nha, sạch sẽ vệ sinh, khuyên mn nên mua ăn thử",1
+"đồ ăn ngon lắm nha, sạch sẽ vệ sinh, khuyên mn nên mua ăn thử :D",1
+"đắt quá đi mất thôi, phần cơm gà ít xỉu ăn ko bõ dính răng nữa",0
+"đồ ăn ngon, nóng hổi, giao hàng nhanh chóng, shipper lịch sự nữa chớ thui",1
+"đắt quá đi mất thôi, phần cơm gà ít xỉu ăn ko bõ dính răng nữa qa",0
+"giao hàng nhanh lắm, đồ ăn đóng gói cẩn thận, gà vẫn còn nóng hổi luôn á :D",1
+"phô mai viên ngon xuất sắc, béo ngậy kéo sợi dài thích cực á",1
+"giao hàng nhanh lắm, đồ ăn đóng gói cẩn thận, gà vẫn còn nóng hổi luôn á ko biết nữa",1
+"burger ăn vừa miệng, nước ngọt lạnh buốt đã khát ghê thui",1
+"gà nguội ngắt ăn chán quá đi, giao hàng lâu ơi là lâu bực mình ghê nha",0
+"giao sai món rồi shop ơi, đặt salad gà mà giao thành khoai tây chiên là sao",0
+"giao hàng nhanh lắm, đồ ăn đóng gói cẩn thận, gà vẫn còn nóng hổi luôn á nha",1
+"combo gà giá hợp lý, ăn no nê luôn á, nói chung rất hài lòng thui",1
+"burger ăn vừa miệng, nước ngọt lạnh buốt đã khát ghê!",1
+"thái độ nv phục vụ tệ quá, càu nhàu và gắt gỏng với khách hàng thui",0
+"thích nhất salad kfc tươi ngon sốt béo, gà giòn cay đỉnh chóp luôn thui",1
+"gà rán bên trong còn đỏ đỏ chưa chín kĩ, sợ bị ngộ động ghê, làm ăn cẩu thả :(",0
+"Gà rán giòn ngon, phục vụ nhanh, xuất sắc luôn nha kfc! thui",1
+"gà nguội ngắt ăn chán quá đi, giao hàng lâu ơi là lâu bực mình ghê thui",0
+"thích nhất salad kfc tươi ngon sốt béo, gà giòn cay đỉnh chóp luôn",1
+"đồ ăn ngon lắm nha, sạch sẽ vệ sinh, khuyên mn nên mua ăn thử s2",1
+"giao hàng chậm trễ, shipper thái độ lồi lõm khó chịu vô cùng",0
+"Gà rán giòn ngon, phục vụ nhanh, xuất sắc luôn nha kfc! s2",1
+"gà chiên ráo dầu, ăn ko bị ngấy chút nào, nhân viên thân thiện dã man",1
+"thiếu đồ của khách nha shop, đặt combo có nước ngọt mà ko giao pepsi kèm theo :(",0
+"đồ ăn ngon lắm nha, sạch sẽ vệ sinh, khuyên mn nên mua ăn thử á",1
+"thích nhất salad kfc tươi ngon sốt béo, gà giòn cay đỉnh chóp luôn",1
+"đồ ăn ngon lắm nha, sạch sẽ vệ sinh, khuyên mn nên mua ăn thử s2",1
+"gà ăn nhạt nhẽo quá, tương ớt tương cà cho kèm thì quá ít :(",0
+"kfc thì lúc nào cũng ngon r, trà chanh mát lạnh sảng khoái cực kì!",1
+"chờ hơn 1 tiếng mới giao tới nơi, đồ ăn nguội tanh nguội ngắt hết ngon rồi á",0
+"gà rán bên trong còn đỏ đỏ chưa chín kĩ, sợ bị ngộ động ghê, làm ăn cẩu thả qa",0
+"gà rán bên trong còn đỏ đỏ chưa chín kĩ, sợ bị ngộ động ghê, làm ăn cẩu thả :(",0
+"giao hàng chậm trễ, shipper thái độ lồi lõm khó chịu vô cùng ghê",0
+"không gian quán quá ồn ào và mất vệ sinh, sàn nhà đầy giấy ăn rác rưởi qa",0
+"không gian quán quá ồn ào và mất vệ sinh, sàn nhà đầy giấy ăn rác rưởi",0
+"quán sạch sẽ, không gian thoáng đãng, phục vụ chu đáo tận tình 5 sao thui",1
+"gà giòn cay kfc ngon nhất hệ mặt trời, tuần nào cũng phải đặt ăn mới chịu đc á",1
+"Gà rán giòn ngon, phục vụ nhanh, xuất sắc luôn nha kfc! nha",1
+"burger ăn vừa miệng, nước ngọt lạnh buốt đã khát ghê",1
+"giao sai món rồi shop ơi, đặt salad gà mà giao thành khoai tây chiên là sao ghê",0
+"thích nhất salad kfc tươi ngon sốt béo, gà giòn cay đỉnh chóp luôn á",1
+"quán phục vụ chậm quá trời, xếp hàng chờ mòn mỏi cả buổi tối",0
+"thiếu đồ của khách nha shop, đặt combo có nước ngọt mà ko giao pepsi kèm theo!",0
+"chờ hơn 1 tiếng mới giao tới nơi, đồ ăn nguội tanh nguội ngắt hết ngon rồi ghê",0
+"burger bò ngon xỉu, phô mai viên béo ngậy, cho 10 điểm chất lượng á",1
+"thái độ nv phục vụ tệ quá, càu nhàu và gắt gỏng với khách hàng :(",0
+"giao sai món rồi shop ơi, đặt salad gà mà giao thành khoai tây chiên là sao :(",0
+"quán sạch sẽ, không gian thoáng đãng, phục vụ chu đáo tận tình 5 sao ko biết nữa",1
+"đồ ăn ngon, nóng hổi, giao hàng nhanh chóng, shipper lịch sự nữa chớ ko biết nữa",1
+"gà chiên bị khét đen thùi lùi đắng nghét, ko dám cho con ăn luôn!",0
+"sốt mì ý bị chua quá khó ăn, phô mai viên nguội lạnh mất hết độ béo ngậy!",0
+"gà chiên ráo dầu, ăn ko bị ngấy chút nào, nhân viên thân thiện dã man nha",1
+gà rán bị ngấm dầu nhiều quá ăn ngấy vđ ko chịu nổi :(,0
+"đắt quá đi mất thôi, phần cơm gà ít xỉu ăn ko bõ dính răng nữa ko biết nữa",0
+"khoai tây chiên giòn rụm, ship nhanh cực kì, sẽ ủng hộ dài dài á",1
+gà rán bị ngấm dầu nhiều quá ăn ngấy vđ ko chịu nổi qa,0
+"burger ăn vừa miệng, nước ngọt lạnh buốt đã khát ghê s2",1
+gà rán bị ngấm dầu nhiều quá ăn ngấy vđ ko chịu nổi :(,0
+"combo gà giá hợp lý, ăn no nê luôn á, nói chung rất hài lòng nha",1
+"burger bò ngon xỉu, phô mai viên béo ngậy, cho 10 điểm chất lượng ko biết nữa",1
+gà rán bị ngấm dầu nhiều quá ăn ngấy vđ ko chịu nổi thui,0
+"quán phục vụ chậm quá trời, xếp hàng chờ mòn mỏi cả buổi tối :(",0
+gà rán bị ngấm dầu nhiều quá ăn ngấy vđ ko chịu nổi :(,0
+"thái độ nv phục vụ tệ quá, càu nhàu và gắt gỏng với khách hàng á",0
+"mì ý ngon chuẩn vị, sốt siêu nhiều, 7up lạnh đã khát, tuyệt vời quá shop nha",1
+"Gà rán giòn ngon, phục vụ nhanh, xuất sắc luôn nha kfc! nha",1
+"chờ hơn 1 tiếng mới giao tới nơi, đồ ăn nguội tanh nguội ngắt hết ngon rồi ghê",0
+"kfc thì lúc nào cũng ngon r, trà chanh mát lạnh sảng khoái cực kì!",1
+"đồ ăn ngon, nóng hổi, giao hàng nhanh chóng, shipper lịch sự nữa chớ s2",1
+"burger bò bị khô cứng, khoai tây chiên thì bị ỉu xìu ko còn giòn nữa :(",0
+"combo gà giá hợp lý, ăn no nê luôn á, nói chung rất hài lòng thui",1
+"sốt mì ý bị chua quá khó ăn, phô mai viên nguội lạnh mất hết độ béo ngậy thui",0
+"sốt mì ý bị chua quá khó ăn, phô mai viên nguội lạnh mất hết độ béo ngậy á",0
+"gà chiên bị khét đen thùi lùi đắng nghét, ko dám cho con ăn luôn thui",0
+"gà chiên ráo dầu, ăn ko bị ngấy chút nào, nhân viên thân thiện dã man thui",1
+"gà ăn nhạt nhẽo quá, tương ớt tương cà cho kèm thì quá ít qa",0
+"thích nhất salad kfc tươi ngon sốt béo, gà giòn cay đỉnh chóp luôn nha",1
+"giao hàng chậm trễ, shipper thái độ lồi lõm khó chịu vô cùng ghê",0
+"mì ý ngon chuẩn vị, sốt siêu nhiều, 7up lạnh đã khát, tuyệt vời quá shop!",1
+"Gà rán giòn ngon, phục vụ nhanh, xuất sắc luôn nha kfc!!",1
+"đồ ăn ngon, nóng hổi, giao hàng nhanh chóng, shipper lịch sự nữa chớ ko biết nữa",1
+"đồ ăn ngon lắm nha, sạch sẽ vệ sinh, khuyên mn nên mua ăn thử ko biết nữa",1
+"burger bò ngon xỉu, phô mai viên béo ngậy, cho 10 điểm chất lượng ko biết nữa",1
+"mì ý ngon chuẩn vị, sốt siêu nhiều, 7up lạnh đã khát, tuyệt vời quá shop :D",1
+"combo gà giá hợp lý, ăn no nê luôn á, nói chung rất hài lòng :D",1
+"thích nhất salad kfc tươi ngon sốt béo, gà giòn cay đỉnh chóp luôn á",1
+"thích nhất salad kfc tươi ngon sốt béo, gà giòn cay đỉnh chóp luôn thui",1
+"đồ ăn ngon lắm nha, sạch sẽ vệ sinh, khuyên mn nên mua ăn thử",1
+"giao sai món rồi shop ơi, đặt salad gà mà giao thành khoai tây chiên là sao qa",0
+"khoai tây chiên giòn rụm, ship nhanh cực kì, sẽ ủng hộ dài dài s2",1
+"gà rán bên trong còn đỏ đỏ chưa chín kĩ, sợ bị ngộ động ghê, làm ăn cẩu thả :(",0
+"phô mai viên ngon xuất sắc, béo ngậy kéo sợi dài thích cực",1
+"thích nhất salad kfc tươi ngon sốt béo, gà giòn cay đỉnh chóp luôn :D",1
+"thích nhất salad kfc tươi ngon sốt béo, gà giòn cay đỉnh chóp luôn!",1
+gà rán bị ngấm dầu nhiều quá ăn ngấy vđ ko chịu nổi :(,0
+"gà chiên ráo dầu, ăn ko bị ngấy chút nào, nhân viên thân thiện dã man :D",1
+"gà nguội ngắt ăn chán quá đi, giao hàng lâu ơi là lâu bực mình ghê nha",0
+"combo gà giá hợp lý, ăn no nê luôn á, nói chung rất hài lòng ko biết nữa",1
+"gà nguội ngắt ăn chán quá đi, giao hàng lâu ơi là lâu bực mình ghê :(",0
+"gà chiên ráo dầu, ăn ko bị ngấy chút nào, nhân viên thân thiện dã man!",1
+"giao hàng chậm trễ, shipper thái độ lồi lõm khó chịu vô cùng!",0
+"combo gà giá hợp lý, ăn no nê luôn á, nói chung rất hài lòng!",1
+"mì ý ngon chuẩn vị, sốt siêu nhiều, 7up lạnh đã khát, tuyệt vời quá shop á",1
+"Gà rán giòn ngon, phục vụ nhanh, xuất sắc luôn nha kfc! nha",1
+gà rán bị ngấm dầu nhiều quá ăn ngấy vđ ko chịu nổi :(,0
+"kfc thì lúc nào cũng ngon r, trà chanh mát lạnh sảng khoái cực kì :D",1
+"khoai tây chiên giòn rụm, ship nhanh cực kì, sẽ ủng hộ dài dài nha",1
+"combo gà giá hợp lý, ăn no nê luôn á, nói chung rất hài lòng!",1
+"kfc thì lúc nào cũng ngon r, trà chanh mát lạnh sảng khoái cực kì thui",1
+"gà nguội ngắt ăn chán quá đi, giao hàng lâu ơi là lâu bực mình ghê",0
+"đồ ăn ngon, nóng hổi, giao hàng nhanh chóng, shipper lịch sự nữa chớ :D",1
+"gà nguội ngắt ăn chán quá đi, giao hàng lâu ơi là lâu bực mình ghê",0
+"phô mai viên ngon xuất sắc, béo ngậy kéo sợi dài thích cực",1
+"gà nguội ngắt ăn chán quá đi, giao hàng lâu ơi là lâu bực mình ghê!",0
+gà rán bị ngấm dầu nhiều quá ăn ngấy vđ ko chịu nổi ghê,0
+"đắt quá đi mất thôi, phần cơm gà ít xỉu ăn ko bõ dính răng nữa qa",0
+"gà chiên bị khét đen thùi lùi đắng nghét, ko dám cho con ăn luôn thui",0
+"burger ăn vừa miệng, nước ngọt lạnh buốt đã khát ghê!",1
+gà rán bị ngấm dầu nhiều quá ăn ngấy vđ ko chịu nổi,0
+"Gà rán giòn ngon, phục vụ nhanh, xuất sắc luôn nha kfc! nha",1
+"khoai tây chiên giòn rụm, ship nhanh cực kì, sẽ ủng hộ dài dài!",1
+"đồ ăn ngon, nóng hổi, giao hàng nhanh chóng, shipper lịch sự nữa chớ qa",1
+"không gian quán quá ồn ào và mất vệ sinh, sàn nhà đầy giấy ăn rác rưởi qa",0
+"gà giòn cay kfc ngon nhất hệ mặt trời, tuần nào cũng phải đặt ăn mới chịu đc ko biết nữa",1
+"gà chiên ráo dầu, ăn ko bị ngấy chút nào, nhân viên thân thiện dã man",1
+"burger bò bị khô cứng, khoai tây chiên thì bị ỉu xìu ko còn giòn nữa thui",0
+"burger ăn vừa miệng, nước ngọt lạnh buốt đã khát ghê á",1
+"burger ăn vừa miệng, nước ngọt lạnh buốt đã khát ghê nha",1
+"combo gà giá hợp lý, ăn no nê luôn á, nói chung rất hài lòng nha",1
+"kfc thì lúc nào cũng ngon r, trà chanh mát lạnh sảng khoái cực kì qa",1
+"burger bò ngon xỉu, phô mai viên béo ngậy, cho 10 điểm chất lượng á",1
+"quán phục vụ chậm quá trời, xếp hàng chờ mòn mỏi cả buổi tối :(",0
+"quán sạch sẽ, không gian thoáng đãng, phục vụ chu đáo tận tình 5 sao thui",1
+"chờ hơn 1 tiếng mới giao tới nơi, đồ ăn nguội tanh nguội ngắt hết ngon rồi :(",0
+"gà nguội ngắt ăn chán quá đi, giao hàng lâu ơi là lâu bực mình ghê ko biết nữa",0
+"đồ ăn ngon lắm nha, sạch sẽ vệ sinh, khuyên mn nên mua ăn thử nha",1
+"thiếu đồ của khách nha shop, đặt combo có nước ngọt mà ko giao pepsi kèm theo :(",0
+"quán phục vụ chậm quá trời, xếp hàng chờ mòn mỏi cả buổi tối á",0
+"gà chiên bị khét đen thùi lùi đắng nghét, ko dám cho con ăn luôn",0
+"gà chiên ráo dầu, ăn ko bị ngấy chút nào, nhân viên thân thiện dã man qa",1
+gà rán bị ngấm dầu nhiều quá ăn ngấy vđ ko chịu nổi :(,0
+"phô mai viên ngon xuất sắc, béo ngậy kéo sợi dài thích cực nha",1
+"thích nhất salad kfc tươi ngon sốt béo, gà giòn cay đỉnh chóp luôn nha",1
+"gà nguội ngắt ăn chán quá đi, giao hàng lâu ơi là lâu bực mình ghê!",0
+"thích nhất salad kfc tươi ngon sốt béo, gà giòn cay đỉnh chóp luôn :D",1
+"gà chiên ráo dầu, ăn ko bị ngấy chút nào, nhân viên thân thiện dã man!",1
+"gà giòn cay kfc ngon nhất hệ mặt trời, tuần nào cũng phải đặt ăn mới chịu đc nha",1
+"gà chiên bị khét đen thùi lùi đắng nghét, ko dám cho con ăn luôn :(",0
+"mì ý ngon chuẩn vị, sốt siêu nhiều, 7up lạnh đã khát, tuyệt vời quá shop!",1
+"gà nguội ngắt ăn chán quá đi, giao hàng lâu ơi là lâu bực mình ghê :(",0
+"đồ ăn ngon, nóng hổi, giao hàng nhanh chóng, shipper lịch sự nữa chớ nha",1
+"phô mai viên ngon xuất sắc, béo ngậy kéo sợi dài thích cực á",1
+"quán sạch sẽ, không gian thoáng đãng, phục vụ chu đáo tận tình 5 sao á",1
+"gà chiên ráo dầu, ăn ko bị ngấy chút nào, nhân viên thân thiện dã man nha",1
+"burger ăn vừa miệng, nước ngọt lạnh buốt đã khát ghê s2",1
+"combo gà giá hợp lý, ăn no nê luôn á, nói chung rất hài lòng á",1
+"quán phục vụ chậm quá trời, xếp hàng chờ mòn mỏi cả buổi tối ghê",0
+"không gian quán quá ồn ào và mất vệ sinh, sàn nhà đầy giấy ăn rác rưởi :(",0
+"giao hàng chậm trễ, shipper thái độ lồi lõm khó chịu vô cùng :(",0
+"burger bò ngon xỉu, phô mai viên béo ngậy, cho 10 điểm chất lượng nha",1
+"burger ăn vừa miệng, nước ngọt lạnh buốt đã khát ghê ko biết nữa",1
+"quán sạch sẽ, không gian thoáng đãng, phục vụ chu đáo tận tình 5 sao qa",1
+"giao hàng chậm trễ, shipper thái độ lồi lõm khó chịu vô cùng!",0
+"gà giòn cay kfc ngon nhất hệ mặt trời, tuần nào cũng phải đặt ăn mới chịu đc!",1
+"gà chiên ráo dầu, ăn ko bị ngấy chút nào, nhân viên thân thiện dã man s2",1
+"giao hàng chậm trễ, shipper thái độ lồi lõm khó chịu vô cùng :(",0
+"giao hàng chậm trễ, shipper thái độ lồi lõm khó chịu vô cùng qa",0
+"không gian quán quá ồn ào và mất vệ sinh, sàn nhà đầy giấy ăn rác rưởi!",0
+"gà giòn cay kfc ngon nhất hệ mặt trời, tuần nào cũng phải đặt ăn mới chịu đc qa",1
+gà rán bị ngấm dầu nhiều quá ăn ngấy vđ ko chịu nổi qa,0
+"sốt mì ý bị chua quá khó ăn, phô mai viên nguội lạnh mất hết độ béo ngậy ghê",0
+"kfc thì lúc nào cũng ngon r, trà chanh mát lạnh sảng khoái cực kì nha",1
+"giao hàng chậm trễ, shipper thái độ lồi lõm khó chịu vô cùng :(",0
+"gà chiên ráo dầu, ăn ko bị ngấy chút nào, nhân viên thân thiện dã man nha",1
+gà rán bị ngấm dầu nhiều quá ăn ngấy vđ ko chịu nổi qa,0
+"giao hàng nhanh lắm, đồ ăn đóng gói cẩn thận, gà vẫn còn nóng hổi luôn á ko biết nữa",1
+"combo gà giá hợp lý, ăn no nê luôn á, nói chung rất hài lòng nha",1
+"sốt mì ý bị chua quá khó ăn, phô mai viên nguội lạnh mất hết độ béo ngậy á",0
+"gà ăn nhạt nhẽo quá, tương ớt tương cà cho kèm thì quá ít á",0
+"combo gà giá hợp lý, ăn no nê luôn á, nói chung rất hài lòng nha",1
+"đắt quá đi mất thôi, phần cơm gà ít xỉu ăn ko bõ dính răng nữa :(",0
+"thái độ nv phục vụ tệ quá, càu nhàu và gắt gỏng với khách hàng :(",0
+"burger ăn vừa miệng, nước ngọt lạnh buốt đã khát ghê nha",1
+"quán sạch sẽ, không gian thoáng đãng, phục vụ chu đáo tận tình 5 sao",1
+"burger ăn vừa miệng, nước ngọt lạnh buốt đã khát ghê nha",1
+"thiếu đồ của khách nha shop, đặt combo có nước ngọt mà ko giao pepsi kèm theo!",0
+"thích nhất salad kfc tươi ngon sốt béo, gà giòn cay đỉnh chóp luôn :D",1
+"chờ hơn 1 tiếng mới giao tới nơi, đồ ăn nguội tanh nguội ngắt hết ngon rồi :(",0
+"gà nguội ngắt ăn chán quá đi, giao hàng lâu ơi là lâu bực mình ghê ko biết nữa",0
+"đắt quá đi mất thôi, phần cơm gà ít xỉu ăn ko bõ dính răng nữa á",0
+"thái độ nv phục vụ tệ quá, càu nhàu và gắt gỏng với khách hàng ko biết nữa",0
+"giao hàng nhanh lắm, đồ ăn đóng gói cẩn thận, gà vẫn còn nóng hổi luôn á qa",1
+"burger bò ngon xỉu, phô mai viên béo ngậy, cho 10 điểm chất lượng á",1
+"burger bò bị khô cứng, khoai tây chiên thì bị ỉu xìu ko còn giòn nữa :(",0
+"sốt mì ý bị chua quá khó ăn, phô mai viên nguội lạnh mất hết độ béo ngậy :(",0
+"gà nguội ngắt ăn chán quá đi, giao hàng lâu ơi là lâu bực mình ghê nha",0
+"giao hàng nhanh lắm, đồ ăn đóng gói cẩn thận, gà vẫn còn nóng hổi luôn á thui",1
+"đắt quá đi mất thôi, phần cơm gà ít xỉu ăn ko bõ dính răng nữa :(",0
+"quán sạch sẽ, không gian thoáng đãng, phục vụ chu đáo tận tình 5 sao!",1
+"kfc thì lúc nào cũng ngon r, trà chanh mát lạnh sảng khoái cực kì nha",1
+"gà rán bên trong còn đỏ đỏ chưa chín kĩ, sợ bị ngộ động ghê, làm ăn cẩu thả :(",0
+gà rán bị ngấm dầu nhiều quá ăn ngấy vđ ko chịu nổi!,0
+"khoai tây chiên giòn rụm, ship nhanh cực kì, sẽ ủng hộ dài dài s2",1
+"gà rán bên trong còn đỏ đỏ chưa chín kĩ, sợ bị ngộ động ghê, làm ăn cẩu thả thui",0
+"gà chiên bị khét đen thùi lùi đắng nghét, ko dám cho con ăn luôn ghê",0
+"Gà rán giòn ngon, phục vụ nhanh, xuất sắc luôn nha kfc! á",1
+"quán phục vụ chậm quá trời, xếp hàng chờ mòn mỏi cả buổi tối á",0
+"thiếu đồ của khách nha shop, đặt combo có nước ngọt mà ko giao pepsi kèm theo qa",0
+"thích nhất salad kfc tươi ngon sốt béo, gà giòn cay đỉnh chóp luôn nha",1
+"sốt mì ý bị chua quá khó ăn, phô mai viên nguội lạnh mất hết độ béo ngậy ghê",0
+"Gà rán giòn ngon, phục vụ nhanh, xuất sắc luôn nha kfc! nha",1
+"giao hàng chậm trễ, shipper thái độ lồi lõm khó chịu vô cùng thui",0
+"phô mai viên ngon xuất sắc, béo ngậy kéo sợi dài thích cực s2",1
+"kfc thì lúc nào cũng ngon r, trà chanh mát lạnh sảng khoái cực kì nha",1
+"gà ăn nhạt nhẽo quá, tương ớt tương cà cho kèm thì quá ít ko biết nữa",0
+"đắt quá đi mất thôi, phần cơm gà ít xỉu ăn ko bõ dính răng nữa",0
+"burger bò bị khô cứng, khoai tây chiên thì bị ỉu xìu ko còn giòn nữa",0
+"gà chiên ráo dầu, ăn ko bị ngấy chút nào, nhân viên thân thiện dã man!",1
+"gà nguội ngắt ăn chán quá đi, giao hàng lâu ơi là lâu bực mình ghê ghê",0
+"gà chiên bị khét đen thùi lùi đắng nghét, ko dám cho con ăn luôn ko biết nữa",0
+"kfc thì lúc nào cũng ngon r, trà chanh mát lạnh sảng khoái cực kì :D",1
+"kfc thì lúc nào cũng ngon r, trà chanh mát lạnh sảng khoái cực kì!",1
+"thái độ nv phục vụ tệ quá, càu nhàu và gắt gỏng với khách hàng thui",0
+"không gian quán quá ồn ào và mất vệ sinh, sàn nhà đầy giấy ăn rác rưởi á",0
+"giao hàng chậm trễ, shipper thái độ lồi lõm khó chịu vô cùng :(",0
+"thích nhất salad kfc tươi ngon sốt béo, gà giòn cay đỉnh chóp luôn s2",1
+"đắt quá đi mất thôi, phần cơm gà ít xỉu ăn ko bõ dính răng nữa :(",0
+gà rán bị ngấm dầu nhiều quá ăn ngấy vđ ko chịu nổi :(,0
+"thích nhất salad kfc tươi ngon sốt béo, gà giòn cay đỉnh chóp luôn",1
+"thiếu đồ của khách nha shop, đặt combo có nước ngọt mà ko giao pepsi kèm theo ko biết nữa",0
+"quán phục vụ chậm quá trời, xếp hàng chờ mòn mỏi cả buổi tối thui",0
+"quán sạch sẽ, không gian thoáng đãng, phục vụ chu đáo tận tình 5 sao nha",1
+"quán phục vụ chậm quá trời, xếp hàng chờ mòn mỏi cả buổi tối qa",0
+"gà ăn nhạt nhẽo quá, tương ớt tương cà cho kèm thì quá ít á",0
+"gà nguội ngắt ăn chán quá đi, giao hàng lâu ơi là lâu bực mình ghê qa",0
+"sốt mì ý bị chua quá khó ăn, phô mai viên nguội lạnh mất hết độ béo ngậy ghê",0
+"đồ ăn ngon, nóng hổi, giao hàng nhanh chóng, shipper lịch sự nữa chớ s2",1
+"burger bò ngon xỉu, phô mai viên béo ngậy, cho 10 điểm chất lượng á",1
+"khoai tây chiên giòn rụm, ship nhanh cực kì, sẽ ủng hộ dài dài nha",1
+"gà chiên ráo dầu, ăn ko bị ngấy chút nào, nhân viên thân thiện dã man :D",1
+"gà chiên bị khét đen thùi lùi đắng nghét, ko dám cho con ăn luôn thui",0
+"burger ăn vừa miệng, nước ngọt lạnh buốt đã khát ghê nha",1
+"gà chiên ráo dầu, ăn ko bị ngấy chút nào, nhân viên thân thiện dã man á",1
+"mì ý ngon chuẩn vị, sốt siêu nhiều, 7up lạnh đã khát, tuyệt vời quá shop nha",1
+gà rán bị ngấm dầu nhiều quá ăn ngấy vđ ko chịu nổi á,0
+"gà ăn nhạt nhẽo quá, tương ớt tương cà cho kèm thì quá ít",0
+"đồ ăn ngon, nóng hổi, giao hàng nhanh chóng, shipper lịch sự nữa chớ thui",1
+"quán phục vụ chậm quá trời, xếp hàng chờ mòn mỏi cả buổi tối :(",0
+"sốt mì ý bị chua quá khó ăn, phô mai viên nguội lạnh mất hết độ béo ngậy thui",0
+"gà chiên bị khét đen thùi lùi đắng nghét, ko dám cho con ăn luôn á",0
+"thái độ nv phục vụ tệ quá, càu nhàu và gắt gỏng với khách hàng ko biết nữa",0
+"đắt quá đi mất thôi, phần cơm gà ít xỉu ăn ko bõ dính răng nữa á",0
+"burger ăn vừa miệng, nước ngọt lạnh buốt đã khát ghê :D",1
+"mì ý ngon chuẩn vị, sốt siêu nhiều, 7up lạnh đã khát, tuyệt vời quá shop!",1
+"Gà rán giòn ngon, phục vụ nhanh, xuất sắc luôn nha kfc! qa",1
+"sốt mì ý bị chua quá khó ăn, phô mai viên nguội lạnh mất hết độ béo ngậy nha",0
+"Gà rán giòn ngon, phục vụ nhanh, xuất sắc luôn nha kfc! qa",1
+"khoai tây chiên giòn rụm, ship nhanh cực kì, sẽ ủng hộ dài dài nha",1
+"giao hàng nhanh lắm, đồ ăn đóng gói cẩn thận, gà vẫn còn nóng hổi luôn á",1
+"giao hàng chậm trễ, shipper thái độ lồi lõm khó chịu vô cùng nha",0
+"thiếu đồ của khách nha shop, đặt combo có nước ngọt mà ko giao pepsi kèm theo",0
+"gà chiên ráo dầu, ăn ko bị ngấy chút nào, nhân viên thân thiện dã man nha",1
+"khoai tây chiên giòn rụm, ship nhanh cực kì, sẽ ủng hộ dài dài nha",1
+"kfc thì lúc nào cũng ngon r, trà chanh mát lạnh sảng khoái cực kì s2",1
+"gà chiên ráo dầu, ăn ko bị ngấy chút nào, nhân viên thân thiện dã man thui",1
+"sốt mì ý bị chua quá khó ăn, phô mai viên nguội lạnh mất hết độ béo ngậy qa",0
+"Gà rán giòn ngon, phục vụ nhanh, xuất sắc luôn nha kfc! nha",1
+"quán phục vụ chậm quá trời, xếp hàng chờ mòn mỏi cả buổi tối ghê",0
+"khoai tây chiên giòn rụm, ship nhanh cực kì, sẽ ủng hộ dài dài s2",1
+"thiếu đồ của khách nha shop, đặt combo có nước ngọt mà ko giao pepsi kèm theo :(",0
+"kfc thì lúc nào cũng ngon r, trà chanh mát lạnh sảng khoái cực kì thui",1
+"burger ăn vừa miệng, nước ngọt lạnh buốt đã khát ghê thui",1
+"Gà rán giòn ngon, phục vụ nhanh, xuất sắc luôn nha kfc! :D",1
+"gà giòn cay kfc ngon nhất hệ mặt trời, tuần nào cũng phải đặt ăn mới chịu đc :D",1
+"gà ăn nhạt nhẽo quá, tương ớt tương cà cho kèm thì quá ít nha",0
+"burger ăn vừa miệng, nước ngọt lạnh buốt đã khát ghê!",1
+"gà chiên bị khét đen thùi lùi đắng nghét, ko dám cho con ăn luôn qa",0
+"gà giòn cay kfc ngon nhất hệ mặt trời, tuần nào cũng phải đặt ăn mới chịu đc qa",1
+"burger ăn vừa miệng, nước ngọt lạnh buốt đã khát ghê nha",1
+"quán sạch sẽ, không gian thoáng đãng, phục vụ chu đáo tận tình 5 sao á",1
+"không gian quán quá ồn ào và mất vệ sinh, sàn nhà đầy giấy ăn rác rưởi nha",0
+"giao hàng chậm trễ, shipper thái độ lồi lõm khó chịu vô cùng",0
+"khoai tây chiên giòn rụm, ship nhanh cực kì, sẽ ủng hộ dài dài!",1
+"gà giòn cay kfc ngon nhất hệ mặt trời, tuần nào cũng phải đặt ăn mới chịu đc qa",1
+"chờ hơn 1 tiếng mới giao tới nơi, đồ ăn nguội tanh nguội ngắt hết ngon rồi thui",0
+"gà rán bên trong còn đỏ đỏ chưa chín kĩ, sợ bị ngộ động ghê, làm ăn cẩu thả qa",0
+"chờ hơn 1 tiếng mới giao tới nơi, đồ ăn nguội tanh nguội ngắt hết ngon rồi qa",0
+"gà ăn nhạt nhẽo quá, tương ớt tương cà cho kèm thì quá ít nha",0
+"đồ ăn ngon lắm nha, sạch sẽ vệ sinh, khuyên mn nên mua ăn thử nha",1
+"burger ăn vừa miệng, nước ngọt lạnh buốt đã khát ghê",1
+"chờ hơn 1 tiếng mới giao tới nơi, đồ ăn nguội tanh nguội ngắt hết ngon rồi thui",0
+"quán phục vụ chậm quá trời, xếp hàng chờ mòn mỏi cả buổi tối ko biết nữa",0
+"gà chiên ráo dầu, ăn ko bị ngấy chút nào, nhân viên thân thiện dã man",1
+"mì ý ngon chuẩn vị, sốt siêu nhiều, 7up lạnh đã khát, tuyệt vời quá shop",1
+gà rán bị ngấm dầu nhiều quá ăn ngấy vđ ko chịu nổi!,0
+"gà nguội ngắt ăn chán quá đi, giao hàng lâu ơi là lâu bực mình ghê",0
+"giao hàng nhanh lắm, đồ ăn đóng gói cẩn thận, gà vẫn còn nóng hổi luôn á nha",1
+"quán phục vụ chậm quá trời, xếp hàng chờ mòn mỏi cả buổi tối qa",0
+"kfc thì lúc nào cũng ngon r, trà chanh mát lạnh sảng khoái cực kì nha",1
+"burger bò ngon xỉu, phô mai viên béo ngậy, cho 10 điểm chất lượng nha",1
+"thích nhất salad kfc tươi ngon sốt béo, gà giòn cay đỉnh chóp luôn qa",1
+"giao sai món rồi shop ơi, đặt salad gà mà giao thành khoai tây chiên là sao :(",0
+"burger ăn vừa miệng, nước ngọt lạnh buốt đã khát ghê nha",1
+"thái độ nv phục vụ tệ quá, càu nhàu và gắt gỏng với khách hàng thui",0
+"thiếu đồ của khách nha shop, đặt combo có nước ngọt mà ko giao pepsi kèm theo á",0
+gà rán bị ngấm dầu nhiều quá ăn ngấy vđ ko chịu nổi nha,0
+"không gian quán quá ồn ào và mất vệ sinh, sàn nhà đầy giấy ăn rác rưởi thui",0
+"combo gà giá hợp lý, ăn no nê luôn á, nói chung rất hài lòng á",1
+"chờ hơn 1 tiếng mới giao tới nơi, đồ ăn nguội tanh nguội ngắt hết ngon rồi :(",0
+"burger ăn vừa miệng, nước ngọt lạnh buốt đã khát ghê nha",1
+"thái độ nv phục vụ tệ quá, càu nhàu và gắt gỏng với khách hàng á",0
+"burger bò ngon xỉu, phô mai viên béo ngậy, cho 10 điểm chất lượng nha",1
+"đồ ăn ngon lắm nha, sạch sẽ vệ sinh, khuyên mn nên mua ăn thử nha",1
+"thiếu đồ của khách nha shop, đặt combo có nước ngọt mà ko giao pepsi kèm theo ko biết nữa",0
+"quán phục vụ chậm quá trời, xếp hàng chờ mòn mỏi cả buổi tối á",0
+"gà chiên bị khét đen thùi lùi đắng nghét, ko dám cho con ăn luôn thui",0
+"Gà rán giòn ngon, phục vụ nhanh, xuất sắc luôn nha kfc! á",1
+"gà chiên ráo dầu, ăn ko bị ngấy chút nào, nhân viên thân thiện dã man",1
+gà rán bị ngấm dầu nhiều quá ăn ngấy vđ ko chịu nổi qa,0
+"phô mai viên ngon xuất sắc, béo ngậy kéo sợi dài thích cực á",1
+"khoai tây chiên giòn rụm, ship nhanh cực kì, sẽ ủng hộ dài dài nha",1
+"giao hàng nhanh lắm, đồ ăn đóng gói cẩn thận, gà vẫn còn nóng hổi luôn á s2",1
+"mì ý ngon chuẩn vị, sốt siêu nhiều, 7up lạnh đã khát, tuyệt vời quá shop nha",1
+"thiếu đồ của khách nha shop, đặt combo có nước ngọt mà ko giao pepsi kèm theo nha",0
+"combo gà giá hợp lý, ăn no nê luôn á, nói chung rất hài lòng :D",1
+"burger ăn vừa miệng, nước ngọt lạnh buốt đã khát ghê qa",1
+"khoai tây chiên giòn rụm, ship nhanh cực kì, sẽ ủng hộ dài dài",1
+"không gian quán quá ồn ào và mất vệ sinh, sàn nhà đầy giấy ăn rác rưởi nha",0
+"gà chiên bị khét đen thùi lùi đắng nghét, ko dám cho con ăn luôn",0
+"không gian quán quá ồn ào và mất vệ sinh, sàn nhà đầy giấy ăn rác rưởi",0
+"không gian quán quá ồn ào và mất vệ sinh, sàn nhà đầy giấy ăn rác rưởi qa",0
+"gà chiên bị khét đen thùi lùi đắng nghét, ko dám cho con ăn luôn thui",0
+"gà giòn cay kfc ngon nhất hệ mặt trời, tuần nào cũng phải đặt ăn mới chịu đc!",1
+"phô mai viên ngon xuất sắc, béo ngậy kéo sợi dài thích cực",1
+"khoai tây chiên giòn rụm, ship nhanh cực kì, sẽ ủng hộ dài dài thui",1
+"thiếu đồ của khách nha shop, đặt combo có nước ngọt mà ko giao pepsi kèm theo thui",0
+"gà nguội ngắt ăn chán quá đi, giao hàng lâu ơi là lâu bực mình ghê ko biết nữa",0
+"đồ ăn ngon lắm nha, sạch sẽ vệ sinh, khuyên mn nên mua ăn thử :D",1
+"đồ ăn ngon lắm nha, sạch sẽ vệ sinh, khuyên mn nên mua ăn thử ko biết nữa",1
+"gà giòn cay kfc ngon nhất hệ mặt trời, tuần nào cũng phải đặt ăn mới chịu đc s2",1
+"thiếu đồ của khách nha shop, đặt combo có nước ngọt mà ko giao pepsi kèm theo",0
+"burger ăn vừa miệng, nước ngọt lạnh buốt đã khát ghê thui",1
+"gà ăn nhạt nhẽo quá, tương ớt tương cà cho kèm thì quá ít nha",0
+"giao hàng nhanh lắm, đồ ăn đóng gói cẩn thận, gà vẫn còn nóng hổi luôn á nha",1
+"đồ ăn ngon, nóng hổi, giao hàng nhanh chóng, shipper lịch sự nữa chớ :D",1
+"gà rán bên trong còn đỏ đỏ chưa chín kĩ, sợ bị ngộ động ghê, làm ăn cẩu thả!",0
+"quán phục vụ chậm quá trời, xếp hàng chờ mòn mỏi cả buổi tối thui",0
+"gà rán bên trong còn đỏ đỏ chưa chín kĩ, sợ bị ngộ động ghê, làm ăn cẩu thả :(",0
+"đồ ăn ngon, nóng hổi, giao hàng nhanh chóng, shipper lịch sự nữa chớ!",1
+"quán sạch sẽ, không gian thoáng đãng, phục vụ chu đáo tận tình 5 sao s2",1
+"giao sai món rồi shop ơi, đặt salad gà mà giao thành khoai tây chiên là sao!",0
+"chờ hơn 1 tiếng mới giao tới nơi, đồ ăn nguội tanh nguội ngắt hết ngon rồi :(",0
+"khoai tây chiên giòn rụm, ship nhanh cực kì, sẽ ủng hộ dài dài",1
+"burger bò bị khô cứng, khoai tây chiên thì bị ỉu xìu ko còn giòn nữa ghê",0
+"đồ ăn ngon, nóng hổi, giao hàng nhanh chóng, shipper lịch sự nữa chớ nha",1
+"burger ăn vừa miệng, nước ngọt lạnh buốt đã khát ghê nha",1
+"khoai tây chiên giòn rụm, ship nhanh cực kì, sẽ ủng hộ dài dài :D",1
+"burger bò bị khô cứng, khoai tây chiên thì bị ỉu xìu ko còn giòn nữa :(",0
+"burger bò ngon xỉu, phô mai viên béo ngậy, cho 10 điểm chất lượng ko biết nữa",1
+"sốt mì ý bị chua quá khó ăn, phô mai viên nguội lạnh mất hết độ béo ngậy",0
+"gà chiên ráo dầu, ăn ko bị ngấy chút nào, nhân viên thân thiện dã man",1
+"combo gà giá hợp lý, ăn no nê luôn á, nói chung rất hài lòng ko biết nữa",1
+"đồ ăn ngon lắm nha, sạch sẽ vệ sinh, khuyên mn nên mua ăn thử qa",1
+"burger bò bị khô cứng, khoai tây chiên thì bị ỉu xìu ko còn giòn nữa qa",0
+"gà giòn cay kfc ngon nhất hệ mặt trời, tuần nào cũng phải đặt ăn mới chịu đc",1
+"burger bò ngon xỉu, phô mai viên béo ngậy, cho 10 điểm chất lượng nha",1
+"gà chiên ráo dầu, ăn ko bị ngấy chút nào, nhân viên thân thiện dã man ko biết nữa",1
+"đồ ăn ngon lắm nha, sạch sẽ vệ sinh, khuyên mn nên mua ăn thử á",1
+"gà chiên bị khét đen thùi lùi đắng nghét, ko dám cho con ăn luôn ko biết nữa",0
+"thiếu đồ của khách nha shop, đặt combo có nước ngọt mà ko giao pepsi kèm theo :(",0
+"thích nhất salad kfc tươi ngon sốt béo, gà giòn cay đỉnh chóp luôn s2",1
+"sốt mì ý bị chua quá khó ăn, phô mai viên nguội lạnh mất hết độ béo ngậy!",0
+"gà chiên bị khét đen thùi lùi đắng nghét, ko dám cho con ăn luôn :(",0
+"gà chiên bị khét đen thùi lùi đắng nghét, ko dám cho con ăn luôn!",0
+"phô mai viên ngon xuất sắc, béo ngậy kéo sợi dài thích cực á",1
+gà rán bị ngấm dầu nhiều quá ăn ngấy vđ ko chịu nổi nha,0
+"burger ăn vừa miệng, nước ngọt lạnh buốt đã khát ghê nha",1
+"đồ ăn ngon, nóng hổi, giao hàng nhanh chóng, shipper lịch sự nữa chớ thui",1
+"quán phục vụ chậm quá trời, xếp hàng chờ mòn mỏi cả buổi tối",0
+"phô mai viên ngon xuất sắc, béo ngậy kéo sợi dài thích cực ko biết nữa",1
+"quán sạch sẽ, không gian thoáng đãng, phục vụ chu đáo tận tình 5 sao nha",1
+"đồ ăn ngon lắm nha, sạch sẽ vệ sinh, khuyên mn nên mua ăn thử nha",1
+"gà giòn cay kfc ngon nhất hệ mặt trời, tuần nào cũng phải đặt ăn mới chịu đc thui",1
+"combo gà giá hợp lý, ăn no nê luôn á, nói chung rất hài lòng nha",1
+"thái độ nv phục vụ tệ quá, càu nhàu và gắt gỏng với khách hàng á",0
+"chờ hơn 1 tiếng mới giao tới nơi, đồ ăn nguội tanh nguội ngắt hết ngon rồi nha",0
+"giao hàng chậm trễ, shipper thái độ lồi lõm khó chịu vô cùng ghê",0
+"mì ý ngon chuẩn vị, sốt siêu nhiều, 7up lạnh đã khát, tuyệt vời quá shop s2",1
+"burger bò ngon xỉu, phô mai viên béo ngậy, cho 10 điểm chất lượng nha",1
+"phô mai viên ngon xuất sắc, béo ngậy kéo sợi dài thích cực!",1
+"gà giòn cay kfc ngon nhất hệ mặt trời, tuần nào cũng phải đặt ăn mới chịu đc nha",1
+"Gà rán giòn ngon, phục vụ nhanh, xuất sắc luôn nha kfc! nha",1
+"quán phục vụ chậm quá trời, xếp hàng chờ mòn mỏi cả buổi tối",0
+"đắt quá đi mất thôi, phần cơm gà ít xỉu ăn ko bõ dính răng nữa :(",0
+"gà nguội ngắt ăn chán quá đi, giao hàng lâu ơi là lâu bực mình ghê ghê",0
+"burger bò ngon xỉu, phô mai viên béo ngậy, cho 10 điểm chất lượng nha",1
+"kfc thì lúc nào cũng ngon r, trà chanh mát lạnh sảng khoái cực kì!",1
+"kfc thì lúc nào cũng ngon r, trà chanh mát lạnh sảng khoái cực kì s2",1
+"burger ăn vừa miệng, nước ngọt lạnh buốt đã khát ghê nha",1
+"gà rán bên trong còn đỏ đỏ chưa chín kĩ, sợ bị ngộ động ghê, làm ăn cẩu thả :(",0
+"gà chiên bị khét đen thùi lùi đắng nghét, ko dám cho con ăn luôn ko biết nữa",0
+"đồ ăn ngon lắm nha, sạch sẽ vệ sinh, khuyên mn nên mua ăn thử thui",1
+"gà chiên ráo dầu, ăn ko bị ngấy chút nào, nhân viên thân thiện dã man á",1
+"burger ăn vừa miệng, nước ngọt lạnh buốt đã khát ghê thui",1
+"chờ hơn 1 tiếng mới giao tới nơi, đồ ăn nguội tanh nguội ngắt hết ngon rồi thui",0
+"gà rán bên trong còn đỏ đỏ chưa chín kĩ, sợ bị ngộ động ghê, làm ăn cẩu thả!",0
+"mì ý ngon chuẩn vị, sốt siêu nhiều, 7up lạnh đã khát, tuyệt vời quá shop thui",1
+"burger ăn vừa miệng, nước ngọt lạnh buốt đã khát ghê nha",1
+"thái độ nv phục vụ tệ quá, càu nhàu và gắt gỏng với khách hàng",0
+"phô mai viên ngon xuất sắc, béo ngậy kéo sợi dài thích cực nha",1
+"khoai tây chiên giòn rụm, ship nhanh cực kì, sẽ ủng hộ dài dài thui",1
+"chờ hơn 1 tiếng mới giao tới nơi, đồ ăn nguội tanh nguội ngắt hết ngon rồi thui",0
+"burger bò bị khô cứng, khoai tây chiên thì bị ỉu xìu ko còn giòn nữa á",0
+"gà chiên ráo dầu, ăn ko bị ngấy chút nào, nhân viên thân thiện dã man s2",1
+"kfc thì lúc nào cũng ngon r, trà chanh mát lạnh sảng khoái cực kì nha",1
+"quán sạch sẽ, không gian thoáng đãng, phục vụ chu đáo tận tình 5 sao á",1
+"burger bò ngon xỉu, phô mai viên béo ngậy, cho 10 điểm chất lượng ko biết nữa",1
+"giao hàng nhanh lắm, đồ ăn đóng gói cẩn thận, gà vẫn còn nóng hổi luôn á nha",1
+"quán phục vụ chậm quá trời, xếp hàng chờ mòn mỏi cả buổi tối!",0
+"phô mai viên ngon xuất sắc, béo ngậy kéo sợi dài thích cực!",1
+"đồ ăn ngon, nóng hổi, giao hàng nhanh chóng, shipper lịch sự nữa chớ ko biết nữa",1
+"đắt quá đi mất thôi, phần cơm gà ít xỉu ăn ko bõ dính răng nữa",0
+"không gian quán quá ồn ào và mất vệ sinh, sàn nhà đầy giấy ăn rác rưởi :(",0
+"đồ ăn ngon lắm nha, sạch sẽ vệ sinh, khuyên mn nên mua ăn thử nha",1
+"gà ăn nhạt nhẽo quá, tương ớt tương cà cho kèm thì quá ít qa",0
+"đồ ăn ngon, nóng hổi, giao hàng nhanh chóng, shipper lịch sự nữa chớ :D",1
+"gà chiên bị khét đen thùi lùi đắng nghét, ko dám cho con ăn luôn á",0
+"gà nguội ngắt ăn chán quá đi, giao hàng lâu ơi là lâu bực mình ghê thui",0
+"thiếu đồ của khách nha shop, đặt combo có nước ngọt mà ko giao pepsi kèm theo!",0
+"gà giòn cay kfc ngon nhất hệ mặt trời, tuần nào cũng phải đặt ăn mới chịu đc nha",1
+"chờ hơn 1 tiếng mới giao tới nơi, đồ ăn nguội tanh nguội ngắt hết ngon rồi qa",0
+"sốt mì ý bị chua quá khó ăn, phô mai viên nguội lạnh mất hết độ béo ngậy nha",0
+"burger bò bị khô cứng, khoai tây chiên thì bị ỉu xìu ko còn giòn nữa ghê",0
+"kfc thì lúc nào cũng ngon r, trà chanh mát lạnh sảng khoái cực kì :D",1
+"gà ăn nhạt nhẽo quá, tương ớt tương cà cho kèm thì quá ít :(",0
+"không gian quán quá ồn ào và mất vệ sinh, sàn nhà đầy giấy ăn rác rưởi :(",0
+"giao sai món rồi shop ơi, đặt salad gà mà giao thành khoai tây chiên là sao ko biết nữa",0
+"khoai tây chiên giòn rụm, ship nhanh cực kì, sẽ ủng hộ dài dài nha",1
+"giao hàng nhanh lắm, đồ ăn đóng gói cẩn thận, gà vẫn còn nóng hổi luôn á nha",1
+"mì ý ngon chuẩn vị, sốt siêu nhiều, 7up lạnh đã khát, tuyệt vời quá shop á",1
+"đồ ăn ngon lắm nha, sạch sẽ vệ sinh, khuyên mn nên mua ăn thử nha",1
+"gà chiên ráo dầu, ăn ko bị ngấy chút nào, nhân viên thân thiện dã man!",1
+"chờ hơn 1 tiếng mới giao tới nơi, đồ ăn nguội tanh nguội ngắt hết ngon rồi ko biết nữa",0
+"gà nguội ngắt ăn chán quá đi, giao hàng lâu ơi là lâu bực mình ghê á",0
+"gà giòn cay kfc ngon nhất hệ mặt trời, tuần nào cũng phải đặt ăn mới chịu đc nha",1
+"giao hàng nhanh lắm, đồ ăn đóng gói cẩn thận, gà vẫn còn nóng hổi luôn á s2",1
+"giao hàng nhanh lắm, đồ ăn đóng gói cẩn thận, gà vẫn còn nóng hổi luôn á!",1
+"giao hàng chậm trễ, shipper thái độ lồi lõm khó chịu vô cùng ko biết nữa",0
+"đồ ăn ngon, nóng hổi, giao hàng nhanh chóng, shipper lịch sự nữa chớ nha",1
+"đắt quá đi mất thôi, phần cơm gà ít xỉu ăn ko bõ dính răng nữa",0
+"đồ ăn ngon lắm nha, sạch sẽ vệ sinh, khuyên mn nên mua ăn thử á",1
+"thích nhất salad kfc tươi ngon sốt béo, gà giòn cay đỉnh chóp luôn ko biết nữa",1
+"không gian quán quá ồn ào và mất vệ sinh, sàn nhà đầy giấy ăn rác rưởi :(",0
+gà rán bị ngấm dầu nhiều quá ăn ngấy vđ ko chịu nổi :(,0
+"thiếu đồ của khách nha shop, đặt combo có nước ngọt mà ko giao pepsi kèm theo ko biết nữa",0
+"burger bò bị khô cứng, khoai tây chiên thì bị ỉu xìu ko còn giòn nữa thui",0
+"gà rán bên trong còn đỏ đỏ chưa chín kĩ, sợ bị ngộ động ghê, làm ăn cẩu thả",0
+"đắt quá đi mất thôi, phần cơm gà ít xỉu ăn ko bõ dính răng nữa :(",0
+"burger bò bị khô cứng, khoai tây chiên thì bị ỉu xìu ko còn giòn nữa qa",0
+"sốt mì ý bị chua quá khó ăn, phô mai viên nguội lạnh mất hết độ béo ngậy á",0
+"mì ý ngon chuẩn vị, sốt siêu nhiều, 7up lạnh đã khát, tuyệt vời quá shop!",1
+"giao sai món rồi shop ơi, đặt salad gà mà giao thành khoai tây chiên là sao :(",0
+"giao hàng nhanh lắm, đồ ăn đóng gói cẩn thận, gà vẫn còn nóng hổi luôn á :D",1
+"gà giòn cay kfc ngon nhất hệ mặt trời, tuần nào cũng phải đặt ăn mới chịu đc qa",1
+"đồ ăn ngon, nóng hổi, giao hàng nhanh chóng, shipper lịch sự nữa chớ nha",1
+"burger bò ngon xỉu, phô mai viên béo ngậy, cho 10 điểm chất lượng s2",1
+"gà chiên bị khét đen thùi lùi đắng nghét, ko dám cho con ăn luôn thui",0
+"giao hàng nhanh lắm, đồ ăn đóng gói cẩn thận, gà vẫn còn nóng hổi luôn á qa",1
+"giao sai món rồi shop ơi, đặt salad gà mà giao thành khoai tây chiên là sao!",0

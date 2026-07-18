@@ -1,0 +1,23 @@
+# Virtual environment
+.venv/
+venv/
+env/
+ENV/
+
+# Python cache
+**/__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# IDEs
+.vscode/
+.idea/
+
+# Streamlit config and cache
+.streamlit/
+
+# OS specific files
+.DS_Store
+Thumbs.db
+Desktop.ini
