@@ -76,7 +76,7 @@ Phan_tich_du_lieu_KFC/
 
 ---
 
-## 🚀 Hướng Dẫn Cài Đặt & Chạy Ứng Dụng
+## Hướng Dẫn Cài Đặt & Chạy Ứng Dụng
 
 ### Bước 1: Clone dự án từ GitHub
 Chạy lệnh sau trong Terminal/Command Prompt:
