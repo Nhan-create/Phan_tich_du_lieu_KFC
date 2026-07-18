@@ -1,14 +1,14 @@
-# KFC AI Recommendation & Customer Analytics Platform 🍗📊
+# KFC AI Recommendation & Customer Analytics Platform
 
 Hệ thống AI Hỗ trợ Quản lý ra Quyết định dựa trên Khai phá Dữ liệu hành vi Khách hàng tại chuỗi cửa hàng KFC Việt Nam. Ứng dụng được phát triển trên nền tảng **Streamlit (Python)**, tích hợp các thuật toán Học máy và Khai phá dữ liệu thực tế giúp tối ưu doanh thu (AOV) và nâng cao trải nghiệm khách hàng (CSAT/NPS).
 
 ---
 
-## 🚀 Tính Năng Chính
+## Tính Năng Chính
 
 Ứng dụng bao gồm 4 phân hệ chính (tương ứng với 4 Tab trong giao diện Streamlit):
 
-### 1. 🛒 Gợi ý giỏ hàng (Upsell & Cross-sell)
+### 1. Gợi ý giỏ hàng (Upsell & Cross-sell)
 *   Sử dụng luật kết hợp từ thuật toán **FP-Growth** (được nâng cấp từ Apriori để tăng tốc độ chạy và tiết kiệm RAM).
 *   Đưa ra các gợi ý món ăn bán kèm thông minh (Món phụ, Nước ngọt) khi nhân viên thu ngân nhập hóa đơn của khách tại quầy hoặc trên ứng dụng.
 *   Áp dụng các **Business Rules** thực tế của KFC:
@@ -17,11 +17,11 @@ Hệ thống AI Hỗ trợ Quản lý ra Quyết định dựa trên Khai phá D
     *   Ưu tiên gợi ý nước ngọt/món phụ dựa trên số lượng người ăn (Party Size).
     *   Áp dụng chính sách ưu đãi giảm 5% cho sản phẩm đề xuất để tăng tỷ lệ chốt đơn.
 
-### 2. 🏪 Khai phá Combo Bán chạy (Menu Engineering)
+### 2. Khai phá Combo Bán chạy (Menu Engineering)
 *   Quét toàn bộ lịch sử đơn hàng để tìm ra các tổ hợp sản phẩm chuẩn (gồm **1 Món chính + 1 Món phụ + 1 Nước ngọt**) có tần suất xuất hiện cùng nhau cao nhất.
 *   Đề xuất các tổ hợp này thành Combo Menu cố định (ví dụ: Combo 1 người, Combo 2 người) với mức chiết khấu 10% để kích thích quyết định mua hàng nhanh của người dùng.
 
-### 3. 👥 Phân cụm Khách hàng (Customer Segmentation)
+### 3. Phân cụm Khách hàng (Customer Segmentation)
 *   Sử dụng thuật toán **K-Means Clustering** để gom nhóm khách hàng dựa trên:
     *   *Tần suất mua hàng (Frequency)*
     *   *Tổng chi tiêu (Monetary)*
@@ -36,7 +36,7 @@ Hệ thống AI Hỗ trợ Quản lý ra Quyết định dựa trên Khai phá D
 
 ---
 
-## 🛠️ Công Nghệ Sử Dụng
+## Công Nghệ Sử Dụng
 
 *   **Ngôn ngữ:** Python 3.10+
 *   **Giao diện:** Streamlit (được tùy biến CSS theo nhận diện thương hiệu KFC Premium)
@@ -49,7 +49,7 @@ Hệ thống AI Hỗ trợ Quản lý ra Quyết định dựa trên Khai phá D
 
 ---
 
-## 📁 Cấu Trúc Thư Mục Dự Án
+## Cấu Trúc Thư Mục Dự Án
 
 ```text
 Phan_tich_du_lieu_KFC/
@@ -111,7 +111,7 @@ Sau khi chạy lệnh trên, trình duyệt sẽ tự động mở trang dashboa
 
 ---
 
-## 📊 Tạo mới dữ liệu kiểm thử (Optional)
+## Tạo mới dữ liệu kiểm thử (Optional)
 Nếu muốn khởi tạo lại dữ liệu giao dịch mẫu và review mới, hãy chạy script:
 ```bash
 python khaiphadulieu-demo/dataset_generator.py
