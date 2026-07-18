@@ -29,7 +29,7 @@ Hệ thống AI Hỗ trợ Quản lý ra Quyết định dựa trên Khai phá D
 *   **Gán nhãn động (Dynamic Labeling):** Tự động phân loại khách hàng thành các nhóm: *Khách VIP*, *Khách tiêu chuẩn*, *Khách tiết kiệm*, *Khách vãng lai* tùy thuộc vào tham số $K$ cấu hình.
 *   Trực quan hóa không gian phân cụm qua biểu đồ phân tán (Scatter Plot) và đưa ra các đề xuất chiến dịch marketing cá nhân hóa tương ứng cho từng nhóm đối tượng.
 
-### 4. 💬 Đánh giá & Phân tích Cảm xúc (NLP Tiếng Việt)
+### 4. Đánh giá & Phân tích Cảm xúc (NLP Tiếng Việt)
 *   Sử dụng mô hình học máy **TF-IDF Vectorizer + Logistic Regression** để dự đoán cảm xúc (Tích cực / Tiêu cực) của phản hồi khách hàng.
 *   **Tiền xử lý tiếng Việt chuyên sâu:** Loại bỏ ký tự đặc biệt, chuẩn hóa *Teencode/Viết tắt* phổ biến (ví dụ: `ko` -> `không`, `nv` -> `nhân viên`, `ship` -> `giao hàng`) và loại bỏ Stopwords tiếng Việt.
 *   **Bản đồ cảnh báo Pain Points:** Tự động thống kê các từ khóa tiêu cực xuất hiện nhiều nhất (ví dụ: "chờ lâu", "nguội ngắt", "thái độ tệ") để giúp cấp quản lý phát hiện nhanh vấn đề vận hành tại các chi nhánh.
